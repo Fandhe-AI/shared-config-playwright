@@ -15,7 +15,7 @@
     "./*": "./src/config/*.ts"
   },
   "peerDependencies": {
-    "@playwright/test": "1.59.1"
+    "@playwright/test": "1.65.1"
   },
   "private": true,
   "scripts": {
